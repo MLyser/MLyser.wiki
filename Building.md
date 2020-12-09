@@ -1,1 +1,1 @@
-How to build the app from source for general usage and development.
+How to build the app from source for general usage and development. (To be updates...)
