@@ -18,5 +18,5 @@ Next use the [scripts](https://github.com/MLyser/MLyser/tree/master/scripts) pro
 ## Getting the Third Party Dependencies 
 The project uses [Pytorch](https://pytorch.org/) and [QT](https://www.qt.io/download-open-source?hsCtaTracking=9f6a2170-a938-42df-a8e2-a9f0b1d6cdce%7C6cb0de4f-9bb5-4778-ab02-bfb62735f3e5) distributed binaries. Please go to their respective website on instructions how to obtain the binaries. 
 
-After getting them move them to the [Mlyser's vendor](https://github.com/MLyser/MLyser/tree/master/MLyser/vendor) folder and the build system will take of the rest.
+After getting them move them to the [Mlyser's vendor](https://github.com/MLyser/MLyser/tree/master/MLyser/vendor) folder and the build system will take care of the rest.
 (Note : Not the global vendor folder)
