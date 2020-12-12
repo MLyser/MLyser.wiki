@@ -1,4 +1,4 @@
-How to build the app from source for and development. Jump ahead to one of the next sections to learn how to build with Premake.
+How to build the app from source for development. Jump ahead to one of the next sections to learn how to build with Premake.
 
 ## Using the Git Code Repository
 
