@@ -2,7 +2,7 @@ How to build the app from source for development. Jump ahead to one of the next 
 
 ## Using the Git Code Repository
 
-If you are planning to make changes or contribute to Premake, working directly against the source code repository is the way to go. The repository contains various [submodules](https://github.com/MLyser/MLyser/wiki/Dependencies) and other  [third party dependencies](https://github.com/MLyser/MLyser/wiki/Dependencies) that it depends on. Instruction for getting the third party dependencies will be explained later in this section.
+If you are planning to make changes or contribute, working directly against the source code repository is the way to go. The repository contains various [submodules](https://github.com/MLyser/MLyser/wiki/Dependencies) and other  [third party dependencies](https://github.com/MLyser/MLyser/wiki/Dependencies) that it depends on. Instruction for getting the third party dependencies will be explained later in this section.
 
 First clone the repository and is submodules recursively 
 
